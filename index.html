@@ -33,7 +33,7 @@
   // Link looks like  socials-ops.github.io/?DgnASB-pq2wi  : the ref code is typed into the WhatsApp chat for us.
   var q = location.search.slice(1);
   var ref = (new URLSearchParams(location.search).get("r") || q.split("&")[0]).replace(/[^A-Za-z0-9_-]/g, "").slice(0, 40);
-  var text = "Hi Rezlea" + (ref ? " ref " + ref : "");
+  var text = "Hi Rezlea! \uD83D\uDC4B I'm looking for a flat on rent in Mumbai." + (ref ? " (Ref: " + ref + ")" : "");
   var url = "https://wa.me/919152915068?text=" + encodeURIComponent(text);
   document.getElementById("go").href = url;
   setTimeout(function () { location.href = url; }, 600);
