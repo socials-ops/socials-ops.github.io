@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flats for rent in Mumbai, no brokerage | Rezlea</title>
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="1000+ flats for rent in Mumbai, no brokerage">
+<meta property="og:description" content="Tell us what you're looking for and Rezlea will share matching flats on WhatsApp.">
+<meta property="og:image" content="https://socials-ops.github.io/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#0f1115;color:#fff;
+       display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center}
+  .box{max-width:420px;padding:24px}
+  img{width:100%;border-radius:16px;margin-bottom:20px}
+  h1{font-size:22px;margin:0 0 8px}
+  p{color:#b8bcc6;margin:0 0 22px}
+  a.btn{display:block;background:#25d366;color:#06240f;font-weight:700;text-decoration:none;padding:15px;border-radius:12px;font-size:17px}
+</style>
+</head>
+<body>
+<div class="box">
+  <img src="preview.jpg" alt="">
+  <h1>Opening WhatsApp&hellip;</h1>
+  <p>Rezlea has 1000+ rentals across Mumbai, all without brokerage.</p>
+  <a class="btn" id="go" href="#">Continue on WhatsApp</a>
+</div>
+<script>
+  // Link looks like  socials-ops.github.io/?DgnASB-pq2wi  : the ref code is typed into the WhatsApp chat for us.
+  var q = location.search.slice(1);
+  var ref = (new URLSearchParams(location.search).get("r") || q.split("&")[0]).replace(/[^A-Za-z0-9_-]/g, "").slice(0, 40);
+  var text = "Hi Rezlea" + (ref ? " ref " + ref : "");
+  var url = "https://wa.me/919152915068?text=" + encodeURIComponent(text);
+  document.getElementById("go").href = url;
+  setTimeout(function () { location.href = url; }, 600);
+</script>
+</body>
+</html>
